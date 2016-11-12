@@ -2,7 +2,7 @@ API Reference for CloudNS.ru
 
 ## APIv1
 
-[**Zones**](v1/zones.md)
+[**Zones**](v1/zones)
 
 - Get list exists zones
 - Create new zone
