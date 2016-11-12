@@ -4,7 +4,7 @@ Get all user zones
 
     curl -X GET http://cloudns.ru/api/dns/v1/zones/ -u {EMAIL}:{SECRET}
 
-Results
+**Results**
 
     {
       "items": [
@@ -21,11 +21,11 @@ Results
 
 Create new zone
 
-Request
+**Request**
 
      curl -XPOST https://cloudns.ru/api/dns/v1/zones/ -u {EMAIL}:{SECRET} -d '{"zone": "test4.com"}' -H "Content-Type: application/json"
 
-Response
+**Response**
 
     {
       "message": "ok",
